@@ -1,4 +1,5 @@
-## What is Gargantua? <a name='gargantua'></a>
+<a name='gargantua'></a>
+## What is Gargantua?
 
 Gargantua is a fork of the php-login project [HUGE](https://github.com/panique/huge).
 
@@ -15,7 +16,8 @@ Some new things to expect in Gargantua:
     - Markdown Support
     - OAuth Support
 
-## What is HUGE? <a name='huge'></a>
+<a name='huge'></a>
+## What is HUGE?
 
 Just a simple user authentication solution inside a super-simple framework skeleton that works out-of-the-box
 (and comes with an auto-installer), using the future-proof official bcrypt password hashing/salting implementation of 
@@ -31,7 +33,8 @@ applications that - surprisingly and intentionally - go back to the basics of pr
 static classes, extremely simple constructs, not-totally-DRY code etc. while keeping the code extremely readable 
 ([StackOverflow](http://www.dev-metal.com/architecture-stackoverflow/), Wikipedia, SoundCloud).
 
-## What is MVC? <a name='mvc'></a>
+<a name='mvc'></a>
+## What is MVC?
 
 *Note: The definition of MVC outlined below is defined as it is implemented in Gargantua.*  
 *Some or all of these points may not be true in other MVC systems*
