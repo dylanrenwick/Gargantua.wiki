@@ -5,10 +5,10 @@ This wiki is still a heavy work in progress, please feel free to contribute if y
 
 ### Table of contents
 
- + [Introduction]()
-    - [What is Gargantua?]()
-    - [What is HUGE?]()
-    - [What is MVC?]()
+ + [Introduction](https://github.com/dylanrenwick/Gargantua/wiki/Introduction)
+    - [What is Gargantua?](https://github.com/dylanrenwick/Gargantua/wiki/Introduction#gargantua)
+    - [What is HUGE?](https://github.com/dylanrenwick/Gargantua/wiki/Introduction#huge)
+    - [What is MVC?](https://github.com/dylanrenwick/Gargantua/wiki/Introduction#mvc)
  + [Installation]()
     - [Automatic]()
     - [Manual]()
